@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Goals & Achievements - AI Study Planner</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <h1><span class="icon">🤖</span> AI Study Planner</h1>
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="dashboard.html">Dashboard</a>
+            <a href="schedule.html">Schedule</a>
+            <a href="subjects.html">Subjects</a>
+            <a href="goals.html" class="active">Goals</a>
+            <a href="analytics.html">Analytics</a>
+            <a href="profile.html">Profile</a>
+        </div>
+    </nav>
+
+    <div class="container">
+        <div class="card">
+            <h2><span class="section-icon">🎯</span> Current Goals</h2>
+            <div class="goals-list">
+                <div class="goal-item">
+                    <h3><span class="icon">📐</span> Complete Calculus Course</h3>
+                    <div class="progress-bar">
+                        <div class="progress-bar-fill" style="width: 70%"></div>
+                    </div>
+                    <p><span class="icon">📅</span> Deadline: November 15, 2025</p>
+                    <span class="goal-badge">⏳ In Progress</span>
+                </div>
+
+                <div class="goal-item">
+                    <h3><span class="icon">🐍</span> Master Python Programming</h3>
+                    <div class="progress-bar">
+                        <div class="progress-bar-fill" style="width: 45%"></div>
+                    </div>
+                    <p><span class="icon">📅</span> Deadline: December 1, 2025</p>
+                    <span class="goal-badge">⏳ In Progress</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="card">
+            <h2><span class="section-icon">🏆</span> Recent Achievements</h2>
+            <div class="achievements-grid">
+                <div class="achievement-card">
+                    <div class="achievement-icon">🏆</div>
+                    <h3>Study Streak Master</h3>
+                    <p>Maintained a 30-day study streak</p>
+                    <span class="achievement-date"><span class="icon">📅</span> Oct 15, 2025</span>
+                </div>
+
+                <div class="achievement-card">
+                    <div class="achievement-icon">⭐</div>
+                    <h3>Subject Expert</h3>
+                    <p>Completed all Physics topics with 90%+ score</p>
+                    <span class="achievement-date"><span class="icon">📅</span> Oct 10, 2025</span>
+                </div>
+
+                <div class="achievement-card">
+                    <div class="achievement-icon">🎯</div>
+                    <h3>Goal Crusher</h3>
+                    <p>Completed 5 study goals ahead of schedule</p>
+                    <span class="achievement-date"><span class="icon">📅</span> Oct 5, 2025</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="card">
+            <h2><span class="section-icon">➕</span> Set New Goal</h2>
+            <form class="goal-form">
+                <div class="form-group">
+                    <label for="goal-title"><span class="icon">🎯</span> Goal Title</label>
+                    <input type="text" id="goal-title" placeholder="e.g., Complete Machine Learning Course">
+                </div>
+                <div class="form-group">
+                    <label for="goal-deadline"><span class="icon">📅</span> Deadline</label>
+                    <input type="date" id="goal-deadline">
+                </div>
+                <div class="form-group">
+                    <label for="goal-description"><span class="icon">📝</span> Description</label>
+                    <textarea id="goal-description" rows="4"></textarea>
+                </div>
+                <button type="submit" class="btn btn-primary">✅ Create Goal</button>
+            </form>
+        </div>
+    </div>
+</body>
+</html>

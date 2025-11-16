@@ -1,0 +1,641 @@
+/* ============================================
+   AI STUDY PLANNER - MODERN EDUCATION THEME
+   Domain: Educational Platform with AI Integration
+   
+   Color Palette:
+   Primary: #2563EB (Deep Blue) - Trust, Focus, Intelligence
+   Secondary: #6366F1 (Indigo) - Innovation, Creativity
+   Accent: #10B981 (Emerald) - Growth, Success, Achievement
+   Warning: #F59E0B (Amber) - Attention, Energy
+   Background: Soft Blue-Gray Gradients
+   Text: #1E293B (Slate) - High Readability
+   
+   Design Philosophy: Clean, modern, accessible, professional
+   ============================================ */
+
+/* ============================================
+   GLOBAL RESET & BASE STYLES
+   ============================================ */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background: linear-gradient(135deg, #EFF6FF 0%, #DBEAFE 25%, #E0E7FF 75%, #F3F4F6 100%);
+    color: #1E293B;
+    min-height: 100vh;
+    line-height: 1.6;
+    position: relative;
+}
+
+/* Subtle background pattern using pure CSS */
+body::before {
+    content: '';
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-image: 
+        radial-gradient(circle at 20% 50%, rgba(37, 99, 235, 0.03) 0%, transparent 50%),
+        radial-gradient(circle at 80% 80%, rgba(99, 102, 241, 0.03) 0%, transparent 50%);
+    pointer-events: none;
+    z-index: -1;
+}
+
+/* ============================================
+   NAVIGATION - Education-Focused Design
+   ============================================ */
+.navbar {
+    background: linear-gradient(135deg, #1E40AF 0%, #2563EB 50%, #6366F1 100%);
+    padding: 1.2rem 2rem;
+    color: white;
+    box-shadow: 0 4px 20px rgba(37, 99, 235, 0.35);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    backdrop-filter: blur(10px);
+}
+
+.navbar h1 {
+    font-size: 1.5rem;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.nav-links {
+    display: flex;
+    gap: 2rem;
+    align-items: center;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    font-weight: 500;
+    padding: 0.5rem 1rem;
+    border-radius: 50px;
+    transition: all 0.3s ease;
+}
+
+.nav-links a:hover {
+    background: rgba(255, 255, 255, 0.25);
+    transform: translateY(-2px);
+}
+
+.nav-links a.active {
+    background: rgba(255, 255, 255, 0.3);
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* Main Container */
+.container {
+    max-width: 1200px;
+    margin: 2rem auto;
+    padding: 0 1rem;
+}
+
+/* ============================================
+   CARDS - Modern Glass Morphism Design
+   ============================================ */
+.card {
+    background: linear-gradient(135deg, rgba(255, 255, 255, 0.98) 0%, rgba(255, 255, 255, 0.92) 100%);
+    border-radius: 20px;
+    padding: 2rem;
+    margin-bottom: 1.5rem;
+    box-shadow: 0 8px 32px rgba(37, 99, 235, 0.12);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    border: 1px solid rgba(37, 99, 235, 0.12);
+    position: relative;
+    overflow: hidden;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 40px rgba(37, 99, 235, 0.2);
+    border-color: rgba(37, 99, 235, 0.25);
+}
+
+/* ============================================
+   BUTTONS - Professional Gradient Style
+   ============================================ */
+.btn {
+    padding: 0.5rem 1rem;
+    border: none;
+    border-radius: 50px;
+    cursor: pointer;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+    transition: all 0.3s ease;
+    text-transform: uppercase;
+    font-size: 1rem;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    text-decoration: none;
+}
+
+.btn-primary {
+    background: linear-gradient(135deg, #2563EB 0%, #6366F1 100%);
+    color: white;
+    box-shadow: 0 4px 15px rgba(37, 99, 235, 0.35);
+}
+
+.btn-primary:hover {
+    background: linear-gradient(135deg, #1D4ED8 0%, #4F46E5 100%);
+    transform: translateY(-3px);
+    box-shadow: 0 8px 25px rgba(37, 99, 235, 0.45);
+}
+
+/* Dashboard Grid */
+.dashboard-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 1.5rem;
+}
+
+.dashboard-grid .card {
+    display: flex;
+    flex-direction: column;
+    min-height: 200px;
+}
+
+.dashboard-grid .card h2 {
+    margin-bottom: 1rem;
+}
+
+.dashboard-grid .card p {
+    margin-bottom: 0.5rem;
+}
+
+.dashboard-grid .card .btn {
+    margin-top: auto;
+}
+
+/* Schedule */
+.schedule {
+    display: grid;
+    gap: 1.5rem;
+}
+
+/* ============================================
+   SCHEDULE ITEMS - Clean Educational Design
+   ============================================ */
+.schedule-item {
+    background: linear-gradient(135deg, rgba(255, 255, 255, 0.98) 0%, rgba(255, 255, 255, 0.92) 100%);
+    padding: 1.5rem;
+    border-radius: 16px;
+    border-left: 5px solid #2563EB;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 15px rgba(37, 99, 235, 0.1);
+    position: relative;
+}
+
+.schedule-item:hover {
+    transform: translateX(8px);
+    box-shadow: 0 8px 25px rgba(37, 99, 235, 0.2);
+    border-left-color: #10B981;
+}
+
+.schedule-item h3 {
+    color: #1E293B;
+    margin-bottom: 0.5rem;
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.schedule-item p {
+    color: #64748B;
+    font-size: 0.95rem;
+}
+
+/* ============================================
+   PROGRESS BAR - Smooth Animated Gradient
+   ============================================ */
+.progress-bar {
+    width: 100%;
+    height: 14px;
+    background: linear-gradient(90deg, #E0E7FF 0%, #DBEAFE 100%);
+    border-radius: 12px;
+    margin: 1.5rem 0;
+    overflow: hidden;
+    position: relative;
+    box-shadow: inset 0 2px 4px rgba(0, 0, 0, 0.06);
+}
+
+.progress-bar-fill {
+    height: 100%;
+    background: linear-gradient(90deg, #2563EB 0%, #6366F1 50%, #10B981 100%);
+    border-radius: 12px;
+    width: 75%;
+    transition: width 0.5s ease;
+    position: relative;
+    overflow: hidden;
+    box-shadow: 0 2px 8px rgba(37, 99, 235, 0.35);
+}
+
+
+/* ============================================
+   HERO SECTION - Landing Page
+   ============================================ */
+.hero {
+    text-align: center;
+    padding: 6rem 2rem;
+    background: linear-gradient(135deg, rgba(37, 99, 235, 0.08) 0%, rgba(99, 102, 241, 0.08) 50%, rgba(16, 185, 129, 0.08) 100%);
+    border-radius: 24px;
+    margin: 2rem 0;
+    position: relative;
+    overflow: hidden;
+}
+
+/* Animated background effect */
+.hero::before {
+    content: '';
+    position: absolute;
+    top: -50%;
+    right: -50%;
+    width: 200%;
+    height: 200%;
+    background: radial-gradient(circle, rgba(37, 99, 235, 0.06) 0%, transparent 70%);
+    animation: rotate 20s linear infinite;
+}
+
+@keyframes rotate {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}
+
+.hero h1 {
+    font-size: 3.5rem;
+    margin-bottom: 1.5rem;
+    background: linear-gradient(135deg, #2563EB 0%, #6366F1 50%, #10B981 100%);
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    font-weight: 700;
+    position: relative;
+    z-index: 1;
+}
+
+.hero p {
+    font-size: 1.2rem;
+    color: #475569;
+    margin-bottom: 2rem;
+    max-width: 600px;
+    margin-left: auto;
+    margin-right: auto;
+    position: relative;
+    z-index: 1;
+}
+
+.features {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 2.5rem;
+    margin-top: 4rem;
+}
+
+.features .card {
+    text-align: center;
+    padding: 2.5rem;
+    background: linear-gradient(135deg, rgba(255, 255, 255, 0.98) 0%, rgba(248, 250, 252, 0.95) 100%);
+    border: 1px solid rgba(37, 99, 235, 0.15);
+}
+
+.features .card:hover {
+    border-color: rgba(37, 99, 235, 0.3);
+}
+
+.features .card h2 {
+    color: #1E293B;
+    margin-bottom: 1rem;
+    font-size: 1.5rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+}
+
+/* Form Elements */
+.form-group {
+    margin-bottom: 2rem;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 0.8rem;
+    font-weight: 600;
+    color: #1E293B;
+}
+
+.form-group input,
+.form-group select {
+    width: 100%;
+    padding: 1rem 1.25rem;
+    border: 2px solid #E2E8F0;
+    border-radius: 12px;
+    font-size: 1rem;
+    transition: all 0.3s ease;
+    background: linear-gradient(135deg, #FFFFFF 0%, #F8FAFC 100%);
+}
+
+.form-group input:focus,
+.form-group select:focus {
+    outline: none;
+    border-color: #2563EB;
+    box-shadow: 0 0 0 4px rgba(37, 99, 235, 0.15);
+    background: #FFFFFF;
+}
+
+.form-group input:hover,
+.form-group select:hover {
+    border-color: #6366F1;
+}
+
+/* Analytics Styles */
+.analytics-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 1.5rem;
+    margin-bottom: 2rem;
+}
+
+.stat-card {
+    text-align: center;
+    padding: 1.5rem;
+}
+
+.stat-value {
+    font-size: 2.5rem;
+    font-weight: 700;
+    background: linear-gradient(135deg, #2563EB 0%, #6366F1 100%);
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    margin: 1rem 0;
+}
+
+.progress-chart {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    height: 200px;
+    padding: 1rem 0;
+}
+
+.chart-bar {
+    width: 45px;
+    background: linear-gradient(to top, #2563EB 0%, #6366F1 50%, #10B981 100%);
+    border-radius: 10px;
+    position: relative;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 12px rgba(37, 99, 235, 0.3);
+}
+
+.chart-bar:hover {
+    transform: scale(1.05);
+    box-shadow: 0 6px 16px rgba(37, 99, 235, 0.4);
+}
+
+.chart-label {
+    position: absolute;
+    bottom: -25px;
+    left: 50%;
+    transform: translateX(-50%);
+    font-size: 0.9rem;
+}
+
+.goals-list {
+    display: grid;
+    gap: 1.5rem;
+}
+
+.goal-item {
+    padding: 1.5rem;
+    background: linear-gradient(135deg, rgba(255, 255, 255, 0.98) 0%, rgba(255, 255, 255, 0.92) 100%);
+    border-radius: 16px;
+    border-left: 5px solid #2563EB;
+    box-shadow: 0 4px 15px rgba(37, 99, 235, 0.1);
+    transition: all 0.3s ease;
+}
+
+.goal-item:hover {
+    border-left-color: #10B981;
+    box-shadow: 0 8px 25px rgba(37, 99, 235, 0.18);
+}
+
+.goal-badge {
+    display: inline-block;
+    padding: 0.5rem 1.25rem;
+    border-radius: 20px;
+    background: linear-gradient(135deg, rgba(37, 99, 235, 0.15) 0%, rgba(99, 102, 241, 0.15) 100%);
+    color: #2563EB;
+    font-size: 0.9rem;
+    font-weight: 600;
+    margin-top: 1rem;
+    border: 1px solid rgba(37, 99, 235, 0.25);
+}
+
+.achievements-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 1.5rem;
+}
+
+.achievement-card {
+    text-align: center;
+    padding: 2rem;
+    background: linear-gradient(135deg, rgba(255, 255, 255, 0.98) 0%, rgba(248, 250, 252, 0.95) 100%);
+    border-radius: 16px;
+    box-shadow: 0 4px 15px rgba(37, 99, 235, 0.1);
+    border: 1px solid rgba(37, 99, 235, 0.12);
+    transition: all 0.3s ease;
+}
+
+.achievement-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 25px rgba(37, 99, 235, 0.18);
+    border-color: rgba(37, 99, 235, 0.25);
+}
+
+.achievement-icon {
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+}
+
+.achievement-date {
+    display: block;
+    margin-top: 1rem;
+    color: #636e72;
+    font-size: 0.9rem;
+}
+
+.subject-distribution {
+    display: grid;
+    gap: 1rem;
+}
+
+.distribution-item {
+    display: grid;
+    grid-template-columns: 150px 1fr 50px;
+    align-items: center;
+    gap: 1rem;
+}
+
+.distribution-bar {
+    height: 10px;
+    background: #e4e9f2;
+    border-radius: 5px;
+    overflow: hidden;
+}
+
+.distribution-fill {
+    height: 100%;
+    background: linear-gradient(90deg, #2563EB 0%, #6366F1 50%, #10B981 100%);
+    border-radius: 5px;
+    transition: width 0.5s ease;
+}
+
+/* ============================================
+   TYPOGRAPHY - Headers & Text
+   ============================================ */
+h2 {
+    margin-bottom: 1.5rem;
+    font-weight: 600;
+    color: #1E293B;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+h3 {
+    color: #334155;
+    font-weight: 600;
+}
+
+p {
+    color: #475569;
+    line-height: 1.7;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 2rem auto;
+    padding: 0 2rem;
+}
+
+textarea {
+    width: 100%;
+    padding: 1rem 1.25rem;
+    border: 2px solid #E2E8F0;
+    border-radius: 12px;
+    resize: vertical;
+    font-family: inherit;
+    transition: all 0.3s ease;
+    background: linear-gradient(135deg, #FFFFFF 0%, #F8FAFC 100%);
+}
+
+textarea:focus {
+    outline: none;
+    border-color: #2563EB;
+    box-shadow: 0 0 0 4px rgba(37, 99, 235, 0.15);
+    background: #FFFFFF;
+}
+
+@media (max-width: 768px) {
+    .hero h1 {
+        font-size: 2.5rem;
+    }
+    
+    .card {
+        padding: 1.5rem;
+    }
+    
+    .container {
+        padding: 0 1rem;
+    }
+    
+    .distribution-item {
+        grid-template-columns: 100px 1fr 50px;
+    }
+    
+    .stat-value {
+        font-size: 2rem;
+    }
+    
+    .chart-bar {
+        width: 30px;
+    }
+}
+
+/* ============================================
+   SUBJECT CARDS - Enhanced Layout
+   ============================================ */
+.subjects-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 1.5rem;
+}
+
+.subject-card {
+    background: linear-gradient(135deg, rgba(255, 255, 255, 0.98) 0%, rgba(248, 250, 252, 0.95) 100%);
+    border-radius: 16px;
+    padding: 1.5rem;
+    box-shadow: 0 4px 15px rgba(37, 99, 235, 0.1);
+    border: 1px solid rgba(37, 99, 235, 0.12);
+    transition: all 0.3s ease;
+}
+
+.subject-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 25px rgba(37, 99, 235, 0.18);
+    border-color: rgba(37, 99, 235, 0.25);
+}
+
+.subject-card h3 {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.subject-stats {
+    display: flex;
+    justify-content: space-between;
+    margin: 1rem 0;
+    color: #64748B;
+    font-size: 0.9rem;
+}
+
+/* ============================================
+   ICON STYLES - Universal Icon System
+   ============================================ */
+.icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.25rem;
+    width: 24px;
+    height: 24px;
+}
+
+.section-icon {
+    font-size: 1.5rem;
+    margin-right: 0.5rem;
+}
+
+.card-icon {
+    font-size: 2rem;
+    margin-bottom: 1rem;
+    display: block;
+}

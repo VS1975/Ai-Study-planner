@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Schedule - AI Study Planner</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <h1><span class="icon">🤖</span> AI Study Planner</h1>
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="dashboard.html">Dashboard</a>
+            <a href="schedule.html" class="active">Schedule</a>
+            <a href="subjects.html">Subjects</a>
+            <a href="goals.html">Goals</a>
+            <a href="analytics.html">Analytics</a>
+            <a href="profile.html">Profile</a>
+        </div>
+    </nav>
+
+    <div class="container">
+        <div class="card">
+            <h2><span class="section-icon">📅</span> Weekly Schedule</h2>
+            <div class="schedule">
+                <div class="schedule-item">
+                    <h3><span class="icon">📆</span> Monday</h3>
+                    <p><span class="icon">🕙</span> 9:00 AM - <span class="icon">🔢</span> Mathematics</p>
+                    <p><span class="icon">🕓</span> 2:00 PM - <span class="icon">⚛️</span> Physics</p>
+                    <p><span class="icon">🕛</span> 4:00 PM - <span class="icon">💻</span> Computer Science</p>
+                </div>
+                <div class="schedule-item">
+                    <h3><span class="icon">📆</span> Tuesday</h3>
+                    <p><span class="icon">🕙</span> 10:00 AM - <span class="icon">🧪</span> Chemistry</p>
+                    <p><span class="icon">🕐</span> 1:00 PM - <span class="icon">🧬</span> Biology</p>
+                    <p><span class="icon">🕒</span> 3:30 PM - <span class="icon">📖</span> English Literature</p>
+                </div>
+                <div class="schedule-item">
+                    <h3><span class="icon">📆</span> Wednesday</h3>
+                    <p><span class="icon">🕙</span> 9:30 AM - <span class="icon">🔬</span> Physics Lab</p>
+                    <p><span class="icon">🕓</span> 2:00 PM - <span class="icon">📐</span> Mathematics</p>
+                    <p><span class="icon">🕛</span> 4:30 PM - <span class="icon">⌨️</span> Programming</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="card">
+            <h2><span class="section-icon">➕</span> Add Study Session</h2>
+            <form>
+                <div class="form-group">
+                    <label for="subject"><span class="icon">📚</span> Subject</label>
+                    <select id="subject">
+                        <option>Mathematics</option>
+                        <option>Physics</option>
+                        <option>Computer Science</option>
+                        <option>Chemistry</option>
+                        <option>Biology</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="date"><span class="icon">📅</span> Date</label>
+                    <input type="date" id="date">
+                </div>
+                <div class="form-group">
+                    <label for="time"><span class="icon">⏰</span> Time</label>
+                    <input type="time" id="time">
+                </div>
+                <button type="submit" class="btn btn-primary">✅ Add Session</button>
+            </form>
+        </div>
+    </div>
+</body>
+</html>

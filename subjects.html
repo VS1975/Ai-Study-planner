@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Subjects - AI Study Planner</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <h1><span class="icon">🤖</span> AI Study Planner</h1>
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="dashboard.html">Dashboard</a>
+            <a href="schedule.html">Schedule</a>
+            <a href="subjects.html" class="active">Subjects</a>
+            <a href="goals.html">Goals</a>
+            <a href="analytics.html">Analytics</a>
+            <a href="profile.html">Profile</a>
+        </div>
+    </nav>
+
+    <div class="container">
+        <div class="card">
+            <h2><span class="section-icon">📚</span> My Subjects</h2>
+            <div class="subjects-grid">
+                <div class="subject-card">
+                    <h3><span class="icon">🔢</span> Mathematics</h3>
+                    <div class="progress-bar">
+                        <div class="progress-bar-fill" style="width: 85%"></div>
+                    </div>
+                    <p><span class="icon">✅</span> 85% Complete</p>
+                    <div class="subject-stats">
+                        <span><span class="icon">📝</span> 32 Topics</span>
+                        <span><span class="icon">⏱️</span> 24 Hours</span>
+                    </div>
+                    <button class="btn btn-primary">👁️ View Details</button>
+                </div>
+
+                <div class="subject-card">
+                    <h3><span class="icon">⚛️</span> Physics</h3>
+                    <div class="progress-bar">
+                        <div class="progress-bar-fill" style="width: 65%"></div>
+                    </div>
+                    <p><span class="icon">✅</span> 65% Complete</p>
+                    <div class="subject-stats">
+                        <span><span class="icon">📝</span> 28 Topics</span>
+                        <span><span class="icon">⏱️</span> 18 Hours</span>
+                    </div>
+                    <button class="btn btn-primary">👁️ View Details</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="card">
+            <h2><span class="section-icon">➕</span> Add New Subject</h2>
+            <form class="subject-form">
+                <div class="form-group">
+                    <label for="subject-name"><span class="icon">📖</span> Subject Name</label>
+                    <input type="text" id="subject-name" placeholder="e.g., Chemistry">
+                </div>
+                <div class="form-group">
+                    <label for="difficulty"><span class="icon">📊</span> Difficulty Level</label>
+                    <select id="difficulty">
+                        <option>Beginner</option>
+                        <option>Intermediate</option>
+                        <option>Advanced</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="priority"><span class="icon">⚡</span> Priority Level</label>
+                    <select id="priority">
+                        <option>High</option>
+                        <option>Medium</option>
+                        <option>Low</option>
+                    </select>
+                </div>
+                <button type="submit" class="btn btn-primary">✅ Add Subject</button>
+            </form>
+        </div>
+    </div>
+</body>
+</html>

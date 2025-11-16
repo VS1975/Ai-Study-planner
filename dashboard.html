@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard - AI Study Planner</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <h1><span class="icon">🤖</span> AI Study Planner</h1>
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="dashboard.html" class="active">Dashboard</a>
+            <a href="schedule.html">Schedule</a>
+            <a href="subjects.html">Subjects</a>
+            <a href="goals.html">Goals</a>
+            <a href="analytics.html">Analytics</a>
+            <a href="profile.html">Profile</a>
+        </div>
+    </nav>
+
+    <div class="container">
+        <div class="dashboard-grid">
+            <div class="card">
+                <h2><span class="section-icon">📊</span> Today's Progress</h2>
+                <div class="progress-bar">
+                    <div class="progress-bar-fill"></div>
+                </div>
+                <p><span class="icon">✅</span> 75% of daily goals completed</p>
+            </div>
+
+            <div class="card">
+                <h2><span class="section-icon">⏰</span> Next Study Session</h2>
+                <p><span class="icon">📚</span> Mathematics - Calculus</p>
+                <p><span class="icon">🕒</span> 2:00 PM - 3:30 PM</p>
+                <a href="schedule.html" class="btn btn-primary">📅 View Schedule</a>
+            </div>
+
+            <div class="card">
+                <h2><span class="section-icon">🏆</span> Study Streak</h2>
+                <p><span class="icon">🔥</span> 5 Days</p>
+                <p><span class="icon">⭐</span> Keep up the great work!</p>
+            </div>
+        </div>
+
+        <div class="card">
+            <h2><span class="section-icon">📖</span> Recent Topics</h2>
+            <div class="schedule">
+                <div class="schedule-item">
+                    <h3><span class="icon">⚛️</span> Physics - Quantum Mechanics</h3>
+                    <p><span class="icon">📅</span> Last studied: Yesterday</p>
+                </div>
+                <div class="schedule-item">
+                    <h3><span class="icon">💻</span> Computer Science - Algorithms</h3>
+                    <p><span class="icon">📅</span> Last studied: 2 days ago</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
